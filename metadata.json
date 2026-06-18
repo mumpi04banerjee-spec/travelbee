@@ -1,0 +1,6 @@
+{
+  "name": "Travel Bee",
+  "description": "A modern, professional, and fully editable travel blog featuring inspiring stories, an admin dashboard, live customization engine, and SEO-optimized metadata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
